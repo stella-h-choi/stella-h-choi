@@ -1,9 +1,10 @@
-Hi, I'm Stella 👋
+<h1>Hi, I'm Stella 👋</h1>
 
-Building Physical AI & automation tools.
+<p>Building <strong>Physical AI</strong> &amp; <strong>automation tools</strong>.</p>
 
 ## Focus
-- Physical AI & Local Automation
+
+**Physical AI · Local Automation**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stella-h-choi/stella-h-choi/main/assets/rabbit.svg">
